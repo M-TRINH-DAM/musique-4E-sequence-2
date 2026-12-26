@@ -1,0 +1,6 @@
+Sons des percussions : enregistrements réels, licence CC0 (domaine public, usage libre sans condition).
+pieds, mains, doigts : github.com/sfzinstruments/body_percussion
+tambour : tom grave joué à la mailloche, Versilian Community Sample Library, github.com/sgossner/VCSL
+Coupés, filtrés et mis au même volume pour le parchemin.
+orch-court, orch-long, orch-tutti : VSCO 2 Community Edition (Versilian Studios), licence CC0, github.com/sgossner/VSCO-2-CE
+  court et long : pupitres de violons, altos, violoncelles et contrebasse, mélangés ; tutti : les mêmes, plus cor, trombone, trompette, timbales et grosse caisse.
